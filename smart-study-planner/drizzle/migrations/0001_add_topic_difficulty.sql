@@ -1,0 +1,1 @@
+ALTER TABLE public.topics ADD COLUMN difficulty smallint NOT NULL DEFAULT 2 CHECK (difficulty BETWEEN 1 AND 3);
